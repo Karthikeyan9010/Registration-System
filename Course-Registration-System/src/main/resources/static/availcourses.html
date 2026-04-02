@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<script type="text/javascript" src="myscript.js"></script>
+
+<style>
+
+td{
+
+   background-color: aliceblue;
+}
+
+body{
+   padding: 50px;
+
+}
+
+</style>
+
+<body>
+
+<h2>Available  Courses</h2>
+
+<table align="center" border="1" style="background-color: black;">
+
+<tr align="center" style="background-color: lightblue">
+<th width="100">courseId</th>
+<th width="150">courseNamne</th>
+<th width="150">trainer</th>
+<th width="140">durationInWeeks</th>
+</tr>
+
+
+<tbody align="center" id="coursetable"></tbody>
+
+
+</table>
+
+<script type="text/javascript">
+      window.onload = function(){
+    	  showCourses();
+      }
+
+
+</script>
+
+
+</body>
+</html>
